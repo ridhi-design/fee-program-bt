@@ -1,0 +1,685 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root{
+
+    --bg-color: #fff4f8;
+    --card-color: #ffe5ee;
+    --primary-color: #14b8a6;
+    --secondary-color: #f9a8d4;
+    --text-color: #1e293b;
+    --input-bg: #fff0f5;
+    --shadow: rgba(0,0,0,0.08);
+}
+
+.dark-theme{
+
+    --bg-color: #0f172a;
+    --card-color: #1e293b;
+    --primary-color: #7c3aed;
+    --secondary-color: #3b82f6;
+    --text-color: #ffffff;
+    --input-bg: #334155;
+    --shadow: rgba(255,255,255,0.08);
+}
+
+body{
+
+    background: var(--bg-color);
+    color: var(--text-color);
+
+    transition: 0.4s ease;
+}
+
+
+
+/* LOGIN PAGE */
+
+.login-page{
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--secondary-color)
+    );
+}
+
+.login-box{
+
+    width: 380px;
+
+    background: var(--card-color);
+
+    padding: 40px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 10px 30px var(--shadow);
+
+    text-align: center;
+}
+
+
+
+/* LOGIN LOGO */
+
+.login-logo{
+
+    width: 90px;
+    height: 90px;
+
+    object-fit: cover;
+
+    border-radius: 30%;
+
+    margin-bottom: 18px;
+
+    box-shadow: 0 6px 18px var(--shadow);
+}
+
+
+
+.login-box h1{
+
+    color: var(--primary-color);
+
+    margin-bottom: 12px;
+
+    font-size: 2.2rem;
+}
+
+.tagline{
+
+    margin-bottom: 30px;
+
+    font-size: 18px;
+    font-weight: 500;
+
+    line-height: 1.6;
+
+    opacity: 0.9;
+}
+
+.login-box form{
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+.login-box input{
+
+    padding: 14px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 14px;
+
+    background: var(--input-bg);
+
+    color: var(--text-color);
+
+    font-size: 15px;
+}
+
+.login-box button{
+
+    padding: 14px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.login-box button:hover{
+
+    transform: translateY(-3px);
+}
+
+
+
+/* DASHBOARD */
+
+.dashboard{
+
+    padding: 30px;
+}
+
+
+
+/* NAVBAR */
+
+nav{
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 40px;
+}
+
+
+
+/* LOGO */
+
+.logo{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.logo img{
+
+    width: 45px;
+    height: 45px;
+
+    object-fit: cover;
+
+    border-radius: 35%;
+}
+
+.logo h2{
+
+    color: var(--primary-color);
+
+    font-size: 2rem;
+}
+
+
+
+/* THEME BUTTON */
+
+#themeToggle{
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.3s ease;
+}
+
+#themeToggle:hover{
+
+    transform: rotate(20deg);
+}
+
+
+
+/* HEADER */
+
+.dashboard-header{
+
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1{
+
+    font-size: 2.2rem;
+
+    margin-bottom: 10px;
+}
+
+.dashboard-header p{
+
+    opacity: 0.8;
+}
+
+
+
+/* CARDS */
+
+.cards-container{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+    margin-bottom: 40px;
+}
+
+.card{
+
+    background: var(--card-color);
+
+    padding: 25px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 25px var(--shadow);
+
+    transition: 0.3s ease;
+
+    position: relative;
+
+    overflow: hidden;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+}
+
+.card::before{
+
+    content: "";
+
+    position: absolute;
+
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: var(--secondary-color);
+
+    top: -40px;
+    right: -40px;
+
+    opacity: 0.2;
+}
+
+.card:hover{
+
+    transform: translateY(-8px);
+}
+
+
+
+/* CARD TEXT */
+
+.card-text{
+
+    flex: 1;
+
+    z-index: 2;
+}
+
+.card h3{
+
+    margin-bottom: 10px;
+
+    font-size: 18px;
+}
+
+.card p{
+
+    font-size: 1.1rem;
+
+    font-weight: 600;
+}
+
+
+
+/* CARD IMAGE */
+
+.card-image{
+
+    width: 72px;
+    height: 72px;
+
+    min-width: 72px;
+
+    border-radius: 20px;
+
+    background: var(--secondary-color);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 12px;
+
+    z-index: 2;
+}
+
+.card-image img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+
+/* CHART */
+
+.chart-section{
+
+    margin-bottom: 40px;
+}
+
+.chart-box{
+
+    background: var(--card-color);
+
+    padding: 25px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 25px var(--shadow);
+}
+
+.chart-box h2{
+
+    margin-bottom: 20px;
+}
+
+canvas{
+
+    width: 100% !important;
+
+    max-height: 400px;
+}
+
+
+
+/* FORM SECTION */
+
+.expense-form-section{
+
+    background: var(--card-color);
+
+    padding: 30px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 25px var(--shadow);
+
+    margin-bottom: 50px;
+}
+
+.expense-form-section h2{
+
+    margin-bottom: 25px;
+}
+
+
+
+/* FORM */
+
+.expense-form{
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px,1fr));
+
+    gap: 20px;
+}
+
+.expense-form input,
+.expense-form select{
+
+    padding: 14px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 14px;
+
+    background: var(--input-bg);
+
+    color: var(--text-color);
+
+    font-size: 15px;
+}
+
+
+
+/* BUTTON */
+
+.expense-form button{
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.expense-form button:hover{
+
+    transform: translateY(-3px);
+}
+
+
+
+/* RECENT EXPENSES */
+
+.recent-expenses{
+
+    background: var(--card-color);
+
+    padding: 30px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 25px var(--shadow);
+
+    margin-bottom: 50px;
+}
+
+.recent-expenses h2{
+
+    margin-bottom: 20px;
+}
+
+
+
+/* EXPENSE ITEM */
+
+.expense-item{
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 18px 22px;
+
+    margin-bottom: 16px;
+
+    border-radius: 22px;
+
+    background: var(--bg-color);
+
+    box-shadow: 0 6px 18px var(--shadow);
+
+    transition: 0.3s ease;
+}
+
+.expense-item:hover{
+
+    transform: translateY(-4px);
+}
+
+
+
+/* LEFT SIDE */
+
+.expense-left{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+
+/* CATEGORY ICON */
+
+.expense-icon{
+
+    width: 58px;
+    height: 58px;
+
+    min-width: 58px;
+
+    border-radius: 18px;
+
+    background: var(--secondary-color);
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+}
+
+.expense-icon img{
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+
+/* EXPENSE INFO */
+
+.expense-info h3{
+
+    font-size: 17px;
+
+    margin-bottom: 4px;
+}
+
+.expense-info p{
+
+    font-size: 14px;
+
+    opacity: 0.7;
+}
+
+
+
+/* AMOUNT */
+
+.expense-amount{
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    color: var(--primary-color);
+}
+
+
+
+/* EMPTY TEXT */
+
+.empty-msg{
+
+    opacity: 0.6;
+}
+
+
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background: var(--primary-color);
+
+    border-radius: 10px;
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+    .dashboard{
+
+        padding: 20px;
+    }
+
+    .dashboard-header h1{
+
+        font-size: 1.8rem;
+    }
+
+    .login-box{
+
+        width: 90%;
+    }
+
+    .expense-item{
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+    .expense-amount{
+
+        margin-left: 74px;
+    }
+}

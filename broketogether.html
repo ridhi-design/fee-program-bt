@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broke Together</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div class="login-page">
+
+        <div class="login-box">
+
+            
+
+            <h1>Broke Together</h1>
+
+            <p class="tagline">
+                Because hostel life keeps everyone broke.
+            </p>
+
+            <form id="loginForm">
+
+                <input type="text"
+                placeholder="Enter Name"
+                required>
+
+                <input type="password"
+                placeholder="Enter Password"
+                required>
+
+                <button type="submit">
+                    Start Sharing Expenses!
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- DASHBOARD -->
+    <div class="dashboard">
+
+        <!-- NAVBAR -->
+        <nav>
+
+            <div class="logo">
+
+                <img src="https://tse2.mm.bing.net/th/id/OIP.kXP34vhiYMTp86XJKIv63AHaE8?pid=Api&P=0&h=180"
+                alt="logo">
+
+                <h2>Broke Together</h2>
+
+            </div>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </nav>
+
+
+
+        <!-- HEADER -->
+        <div class="dashboard-header">
+
+            <h1>Welcome To World Of Brokes! 👋</h1>
+
+            <p>
+                Track, Split & Survive Hostel Expenses.
+            </p>
+
+        </div>
+
+
+
+        <!-- DASHBOARD CARDS -->
+        <div class="cards-container">
+
+            <!-- TOTAL EXPENSE -->
+            <div class="card">
+
+                <div class="card-text">
+
+                    <h3>Total Expenses</h3>
+
+                    <p id="totalExpense">₹0</p>
+
+                </div>
+
+                <div class="card-image">
+
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.cMYWTwXK9QrInry7l0nAAwHaHa?pid=Api&P=0&h=180"
+                    alt="wallet">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- MEMBERS -->
+            <div class="card">
+
+                <div class="card-text">
+
+                    <h3>Number of Members</h3>
+
+                    <p id="totalMembers">
+                        0 Members
+                    </p>
+
+                </div>
+
+                <div class="card-image">
+
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.8pCNrTOeuLdaV8HlaGNfgwHaE8?pid=Api&P=0&h=180"
+                    alt="members">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PER PERSON SHARE -->
+            <div class="card">
+
+                <div class="card-text">
+
+                    <h3>Per Person Share</h3>
+
+                    <p id="perPersonShare">
+                        ₹0/person
+                    </p>
+
+                </div>
+
+                <div class="card-image">
+
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.T51Zy7wsmmT5xCZHqtjpygHaE7?pid=Api&P=0&h=180"
+                    alt="split">
+
+                </div>
+
+            </div>
+
+
+
+            <!-- NOTIFICATIONS -->
+            <div class="card">
+
+                <div class="card-text">
+
+                    <h3>Notifications</h3>
+
+                    <p id="notificationCard">
+                        No Pending Dues
+                    </p>
+
+                </div>
+
+                <div class="card-image">
+
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.oj-tIOc6BCAYZJvrzCXFkAHaHa?pid=Api&P=0&h=180"
+                    alt="bell">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CHART -->
+        <div class="chart-section">
+
+            <div class="chart-box">
+
+                <h2>Weekly Expense Chart</h2>
+
+                <canvas id="expenseChart"></canvas>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ADD EXPENSE -->
+        <div class="expense-form-section">
+
+            <h2>Add New Expense</h2>
+
+            <form class="expense-form">
+
+                <input type="text"
+                id="expenseName"
+                placeholder="Expense Name"
+                required>
+
+
+                <select id="category" required>
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option>Food</option>
+
+                    <option>Electricity</option>
+
+                    <option>WiFi</option>
+
+                    <option>Rent</option>
+
+                    <option>Travel</option>
+
+                    <option>Other</option>
+
+                </select>
+
+
+                <input type="number"
+                id="amount"
+                placeholder="Enter Amount"
+                required>
+
+
+                <input type="number"
+                id="members"
+                placeholder="Number of Members"
+                required>
+
+
+                <button type="submit">
+
+                    Save Expense
+
+                </button>
+
+            </form>
+
+        </div>
+
+
+
+        <!-- RECENT EXPENSES -->
+        <div class="recent-expenses">
+
+            <h2>Recent Expenses</h2>
+
+            <div class="expense-list"
+            id="expenseList">
+
+                <p class="empty-msg">
+
+                    No expenses added yet 👀
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CHART JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
